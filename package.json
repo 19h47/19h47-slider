@@ -38,8 +38,8 @@
 	},
 	"homepage": "https://github.com/19h47/19h47-slider#readme",
 	"devDependencies": {
-		"typescript": "^5.9.2",
-		"vite": "^6.3.4"
+		"typescript": "^7.0.2",
+		"vite": "^8.4.4"
 	},
 	"packageManager": "pnpm@12.8.1"
 }
