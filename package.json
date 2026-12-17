@@ -20,7 +20,7 @@
 		"dev": "vite",
 		"build:types": "tsc -p tsconfig.build.json",
 		"build": "vite build && pnpm run build:types",
-		"deploy": "npm login && npm run build && npm publish"
+		"release": "pnpm build && pnpm publish"
 	},
 	"repository": {
 		"type": "git",
@@ -40,5 +40,6 @@
 	"devDependencies": {
 		"typescript": "^5.9.2",
 		"vite": "^6.3.4"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }
