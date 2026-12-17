@@ -9,8 +9,10 @@ Based on the W3C APG multi-thumb slider pattern:
 ## Installation
 
 ```bash
-npm i @19h47/slider
+pnpm add @19h47/slider
 ```
+
+Also works with `npm` / `yarn` / `bun`.
 
 ## Markup (HTML-first)
 
